@@ -98,8 +98,9 @@ You are inside a **cloud IDE** that is part of a wizard for building pages. Here
 
 After writing or editing code, the admin must **sync** it back to the Rev-Ops platform:
 
-- **Option A — VS Code Extension**: Click the **"Sync Code"** button in the Rev-Ops sidebar panel (left side of the IDE). This is the recommended approach.
-- **Option B — Terminal command**: Run `bash sync.sh` in the terminal. This reads the project files and sends them to the backend.
+Click the **"Sync Code"** button in the Rev-Ops sidebar panel (left side of the IDE).
+
+**Note:** You (the AI) cannot sync code. Always tell the admin to click the Sync Code button.
 
 After syncing, the admin can:
 - **Preview** the page (Preview tab in the wizard) to see it rendered with mock data
@@ -110,4 +111,4 @@ After syncing, the admin can:
 - Code changes are NOT automatically synced — the admin must explicitly sync
 - The Preview tab compiles the code temporarily and renders it with mock props
 - The final Compile & Save step creates the production bundle
-- If the admin asks you to "sync" or "save", remind them to click Sync Code or run `bash sync.sh`
+- If the admin asks you to "sync" or "save", remind them to click the **Sync Code** button in the Rev-Ops sidebar panel (left side), or run `bash sync.sh` in the terminal. You cannot do this for them.
